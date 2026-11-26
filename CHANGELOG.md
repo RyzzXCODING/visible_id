@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1+1.21.11
+
+- Fixed Android/Zalith Launcher startup crash caused by bundled `owo-sentinel`: its static initializer launches a Swing/GTK window which is unsupported on Android. `owo-sentinel` is no longer bundled into the mod JAR; `owo-lib` (GUI, networking, endec) is preserved.
+
 ## 1.0.0+1.21.11
 
 - Rebranded Visible (mod id `visible_id`), based on Show Me Your Skin by enjarai (MIT).

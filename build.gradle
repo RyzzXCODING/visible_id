@@ -43,9 +43,13 @@ dependencies {
 	modImplementation(include("org.ladysnake.cardinal-components-api:cardinal-components-base:${property("deps.cardinal-components-api")}"))
 	modImplementation(include("org.ladysnake.cardinal-components-api:cardinal-components-entity:${property("deps.cardinal-components-api")}"))
 
-	// owo-lib provides the braid GUI framework, networking and endec serialization
+	// owo-lib provides the braid GUI framework, networking and endec serialization.
+	// owo-sentinel is intentionally NOT included: its static initializer
+	// (io.wispforest.owosentinel.Maldenhagen.<clinit>) launches a Swing/GTK
+	// window which crashes on Android (no GTK/Swing support). Visible does not
+	// use owo-sentinel for any functionality, so bundling it would break
+	// Android/Zalith Launcher startup.
 	modImplementation "io.wispforest:owo-lib:${property("deps.owo")}"
-	include "io.wispforest:owo-sentinel:${property("deps.owo")}"
 
 	// Mod Menu integration.
 	modImplementation "com.terraformersmc:modmenu:${property("deps.modmenu")}"
