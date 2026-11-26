@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.alpoyy.visible.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "LivingEntityAccessor",
+    "compat.wildfiregender.GenderArmorLayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "ClientMannequinAccessor",
+    "ClientMannequinMixin",
+    "ItemStackRenderStateAccessor",
+    "LivingEntityMixin",
+    "LivingEntityRendererMixin",
+    "armor.EquipmentLayerRendererMixin",
+    "hat.CustomHeadLayerMixin",
+    "hat.HudMixin",
+    "shield.ItemInHandLayerMixin",
+    "shield.ItemInHandRendererMixin"
+  ]
+}

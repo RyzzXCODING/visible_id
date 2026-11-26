@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "visible_id",
+  "version": "${version}",
+
+  "name": "Visible",
+  "description": "Visible lets you customize how players appear: hide or show individual armor pieces, trims and enchantment glints, toggle nametags, keep visuals visible in combat, and fine-tune everything per player with a sleek Crystal Glass interface.",
+  "authors": [
+    "Alpoyy"
+  ],
+  "contact": {
+    "homepage": "https://github.com/RyzzXCODING/visible_id",
+    "sources": "https://github.com/RyzzXCODING/visible_id",
+    "issues": "https://github.com/RyzzXCODING/visible_id/issues"
+  },
+
+  "license": "MIT",
+  "icon": "assets/visible_id/icon.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.alpoyy.visible.Visible"
+    ],
+    "client": [
+      "com.alpoyy.visible.VisibleClient"
+    ],
+    "modmenu": [
+      "com.alpoyy.visible.compat.modmenu.ModMenuIntegration"
+    ],
+    "cardinal-components": [
+      "com.alpoyy.visible.Components"
+    ]
+  },
+  "mixins": [
+    "visible_id.mixins.json"
+  ],
+  "accessWidener" : "visible_id.accesswidener",
+
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "fabric-api": "*",
+    "minecraft": ">=1.21.11 <1.22",
+    "owo": ">=0.13.0",
+    "cardinal-components-base": "*",
+    "cardinal-components-entity": "*"
+  },
+
+  "custom": {
+    "cardinal-components": [
+      "visible_id:armor_config"
+    ]
+  }
+}

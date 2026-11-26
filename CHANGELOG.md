@@ -1,0 +1,12 @@
+# Changelog
+
+## 1.0.0+1.21.11
+
+- Rebranded Visible (mod id `visible_id`), based on Show Me Your Skin by enjarai (MIT).
+- Migrated to Minecraft 1.21.11, Fabric Loader 0.19.5, Fabric API 0.141.6+1.21.11.
+- New Crystal Glass interface: frosted translucent panels, thin accent-tinted borders, native background blur, responsive layout.
+- Full-spectrum color picker: 2D saturation/brightness field, hue bar, hex input, RGB sliders, presets, reset, persistent accent color.
+- New keybind "Open Visible GUI" (default V) in the new "Visible" keybind category; configurable in Minecraft Controls.
+- All original features preserved: per-piece armor/trim/glint visibility, elytra, shield, hat, nametag, combat handling, per-player synced and local overrides, global toggle, Mod Menu integration.
+- Replaced the cicada config dependency with plain Gson (corrupted configs now fall back to defaults instead of crashing).
+- Fixed a potential crash in `ModConfig.getOverride` and exposed combat cooldown / fade-out settings in the GUI.

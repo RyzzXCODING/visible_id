@@ -1,0 +1,81 @@
+key:
+  category:
+    visible_id:
+      visible: Visible
+  visible_id:
+    open_gui: Open Visible GUI
+    global_toggle: Global Toggle
+    global_toggle.enable: "§aEnabled §rplayer visual customization."
+    global_toggle.disable: "§cDisabled §rplayer visual customization."
+gui:
+  visible_id:
+    title: Visible
+    subtitle: Player Visual Customization
+    close: Close
+    tab:
+      armor: Armor
+      players: Players
+      extras: Extras
+      colors: Colors
+      settings: Settings
+    armor:
+      title: Armor Visibility
+      hint: Click a label to toggle the whole piece
+      piece:
+        head: Helmet
+        chest: Chestplate
+        legs: Leggings
+        feet: Boots
+        elytra: Elytra
+        shield: Shield
+        hat: Hat
+      show_all: Show All
+      hide_all: Hide All
+      glintTooltip: Enable enchantment glint
+      baseTooltip: Show the armor piece itself
+      trimTooltip: Show armor trims
+      synced: Synced
+      global: Global
+      previewUnavailable: Preview Unavailable
+    players:
+      title: Player Overrides
+      hint: Pick a player, then customize their visuals
+      reset: Reset Player
+      addHint: Online players appear automatically
+      syncedHint: The server manages visuals settings; edit your own below
+      editInArmorTab: Configure armor pieces for this player in the Armor tab
+    extras:
+      title: Extra Options
+      globalToggle: Enable Visible
+      globalToggleTooltip: Master switch for all customization, press %1$s to toggle ingame.
+      overridesEnabled: Local overrides in server mode
+      overridesEnabledTooltip: "Use client-side local overrides when the server provides synced settings.\n(not visible to other players)"
+      combatCooldown: Combat cooldown
+      combatCooldownTooltip: How long visuals stay hidden after combat (seconds)
+      fadeOutTime: Combat fade out
+      fadeOutTimeTooltip: How long the fade back to visible takes (seconds)
+      seconds: "%ss"
+      combatTooltipShort: Show visuals in combat
+      nameTagTooltipShort: Show nametag
+      forceElytraTooltipShort: Keep visuals while gliding
+    colors:
+      title: Accent Color
+      hint: Pick any color for the Visible interface
+      saturation: Saturation
+      brightness: Brightness
+      hue: Hue
+      hex: HEX
+      hexTooltip: Type a hex color like #7DF9FF
+      invalidHex: Invalid hex color
+      presets: Presets
+      reset: Reset to Default
+      appliedPreview: Live preview
+    settings:
+      title: Settings
+      keybindHint: Open this screen with %1$s, change it in Options → Controls → Key Binds
+      resetAll: Reset All Settings
+      resetAllConfirm: Click again to confirm
+      resetAllDone: All Visible settings were reset
+      about: About
+      aboutText: "Visible %s — player visual customization for Fabric.\nA rebrand of Show Me Your Skin by enjarai (MIT)."
+      modMenuHint: Also available through Mod Menu
