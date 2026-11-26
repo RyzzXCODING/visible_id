@@ -95,8 +95,8 @@ public class ScreenRoot extends StatefulWidget {
         // Responsive: fit any window size and GUI scale
         int maxW = (int) Math.floor(constraints.maxWidth());
         int maxH = (int) Math.floor(constraints.maxHeight());
-        int panelW = Mth.clamp(372, 40, Math.max(40, maxW - 8));
-        int panelH = Mth.clamp(220, 40, Math.max(40, maxH - 8));
+        int panelW = Mth.clamp(520, 60, Math.max(60, maxW - 8));
+        int panelH = Mth.clamp(460, 60, Math.max(60, maxH - 8));
 
         return new Align(
           Alignment.CENTER,

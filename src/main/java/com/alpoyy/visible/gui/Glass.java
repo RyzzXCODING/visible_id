@@ -5,7 +5,6 @@ import io.wispforest.owo.braid.core.Alignment;
 import io.wispforest.owo.braid.core.Color;
 import io.wispforest.owo.braid.core.Insets;
 import io.wispforest.owo.braid.framework.BuildContext;
-import io.wispforest.owo.braid.framework.instance.WidgetTransform;
 import io.wispforest.owo.braid.framework.widget.Widget;
 import io.wispforest.owo.braid.widgets.SpriteWidget;
 import io.wispforest.owo.braid.widgets.animated.AnimatedAlign;
@@ -64,41 +63,29 @@ public final class Glass {
 
   /** Main frosted glass surface with a thin pale-accent border. */
   public static Widget panel(Widget child) {
-    return new Stack(
-      new StackBase(new CustomDraw((graphics, transform) -> paintPanel(graphics, transform, SURFACE, 1.0))),
+    return new Box(
+      fromRgb(SURFACE, 1.0),
+      true,
       child
     );
   }
 
   /** Slightly raised glass card for rows and sections. */
   public static Widget card(Widget child) {
-    return new Stack(
-      new StackBase(new CustomDraw((graphics, transform) -> paintPanel(graphics, transform, SURFACE_RAISED, 0.75))),
+    return new Box(
+      fromRgb(SURFACE_RAISED, 1.0),
+      true,
       child
     );
   }
 
   /** Dark inset well for lists and inputs. */
   public static Widget well(Widget child) {
-    return new Stack(
-      new StackBase(new CustomDraw((graphics, transform) -> paintPanel(graphics, transform, SURFACE_INSET, 0.65))),
+    return new Box(
+      fromRgb(SURFACE_INSET, 1.0),
+      true,
       child
     );
-  }
-
-  private static void paintPanel(io.wispforest.owo.braid.core.BraidGraphics graphics, WidgetTransform transform, int surface, double borderAlphaScale) {
-    int w = (int) Math.ceil(transform.width());
-    int h = (int) Math.ceil(transform.height());
-    if (w <= 0 || h <= 0) return;
-
-    // frosted translucent body
-    graphics.fill(0, 0, w, h, surface);
-    // glass sheen along the top edge
-    graphics.fill(0, 0, w, 1, HIGHLIGHT);
-    // soft shadow along the bottom edge
-    graphics.fill(0, h - 1, w, h, SHADOW);
-    // thin semi-transparent border
-    graphics.drawRectOutline(0, 0, w, h, argb(borderRgb(), borderAlpha() * borderAlphaScale));
   }
 
   /** Thin horizontal divider with a faint accent tint. */

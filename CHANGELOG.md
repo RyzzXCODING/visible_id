@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2+1.21.11
+
+- Fixed blank GUI content panel: replaced `Stack`-based glass panels (`Glass.panel`, `Glass.card`, `Glass.well`) with `Box`-based panels so that layout constraints propagate correctly from the sized container down to the `Column` and `Flexible` content widgets. Previously, `Stack` sized to its content instead of respecting tight constraints, causing `Flexible(content)` to receive zero height and leaving the main content panel empty. Increased minimum panel size from 372x220 to 520x460.
+
 ## 1.0.1+1.21.11
 
 - Fixed Android/Zalith Launcher startup crash caused by bundled `owo-sentinel`: its static initializer launches a Swing/GTK window which is unsupported on Android. `owo-sentinel` is no longer bundled into the mod JAR; `owo-lib` (GUI, networking, endec) is preserved.
